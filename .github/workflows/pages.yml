@@ -22,6 +22,7 @@ jobs:
       - run: yarn install --frozen-lockfile --non-interactive
       - uses: actions/configure-pages@v5
         id: pages
+      - run: python3 scripts/assemble-videos.py
       - run: yarn build
         env:
           SITE_URL: ${{ steps.pages.outputs.origin }}

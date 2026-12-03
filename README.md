@@ -24,3 +24,7 @@ Node.js 16 is end-of-life; a future dependency migration is recommended. No appl
 ## Credits
 
 Adapted from [Brittany Chiang v4](https://github.com/bchiang7/v4). Original design by [Brittany Chiang](https://brittanychiang.com). MIT license retained in `LICENSE`.
+
+## Video assets
+
+The two December demo videos are versioned as parts in `video-assets/`. Run `python3 scripts/assemble-videos.py` after a fresh checkout to reconstruct the MP4 files and verify their SHA-256 hashes. GitHub Actions runs this step automatically before building.

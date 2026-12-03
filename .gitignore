@@ -9,3 +9,7 @@ package-lock.json
 .DS_Store
 
 .vscode/
+
+# Generated from versioned video parts
+/static/videos/end2end-sr-2026-12.mp4
+/static/videos/occupancy-topview-2026-12.mp4

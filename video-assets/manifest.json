@@ -1,0 +1,28 @@
+[
+  {
+    "file": "end2end-sr-2026-12.mp4",
+    "bytes": 41002529,
+    "sha256": "79d957215ee3a606146cca2288077b1132922c341f9f1bf1e5556cc8d050a56d",
+    "parts": [
+      "end2end-sr-2026-12.mp4.part000",
+      "end2end-sr-2026-12.mp4.part001",
+      "end2end-sr-2026-12.mp4.part002",
+      "end2end-sr-2026-12.mp4.part003",
+      "end2end-sr-2026-12.mp4.part004",
+      "end2end-sr-2026-12.mp4.part005",
+      "end2end-sr-2026-12.mp4.part006"
+    ]
+  },
+  {
+    "file": "occupancy-topview-2026-12.mp4",
+    "bytes": 28433595,
+    "sha256": "61cfd458dd0e680e34d4953a48deb4964f372832926aed84e8c522b150af4f4b",
+    "parts": [
+      "occupancy-topview-2026-12.mp4.part000",
+      "occupancy-topview-2026-12.mp4.part001",
+      "occupancy-topview-2026-12.mp4.part002",
+      "occupancy-topview-2026-12.mp4.part003",
+      "occupancy-topview-2026-12.mp4.part004"
+    ]
+  }
+]

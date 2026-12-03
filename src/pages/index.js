@@ -11,8 +11,8 @@ const Main = styled.main`
   .featured-demo { padding-top: 0; }
   .demo-frame { margin: 0; border: 1px solid var(--lightest-navy); border-radius: var(--border-radius); overflow: hidden; background: var(--light-navy); }
   .demo-frame + .demo-frame { margin-top: 32px; }
-  .demo-frame .demo-video-standard { aspect-ratio: 320 / 117; }
-  .demo-frame video { display: block; width: 100%; height: auto; aspect-ratio: 393 / 155; background: #020c1b; }
+  .demo-frame .demo-video-standard { aspect-ratio: 3 / 1; }
+  .demo-frame video { display: block; width: 100%; height: auto; aspect-ratio: 28 / 9; background: #020c1b; }
   .demo-frame figcaption { padding: 18px 24px; color: var(--light-slate); font-size: var(--fz-md); }
   .demo-frame p { margin: 0; }
   .eyebrow { color: var(--green); font-family: var(--font-mono); }
@@ -62,18 +62,18 @@ const IndexPage = ({ location }) => (
       <section id="demo" className="featured-demo" aria-labelledby="demo-title">
         <h2 id="demo-title" className="numbered-heading">Demo Presentation</h2>
         <figure className="demo-frame">
-          <video controls playsInline preload="none" poster="/videos/research-demo-blurred-poster.jpg" aria-label="Multi-camera visual perception and local scene replay demonstration">
-            <source src="/videos/research-demo-blurred.mp4" type="video/mp4" />
-            Your browser does not support embedded video. <a href="/videos/research-demo-blurred.mp4">Open the demonstration video.</a>
+          <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster.jpg" aria-label="Multi-camera visual perception and local scene replay demonstration">
+            <source src="/videos/end2end-sr-2026-12.mp4" type="video/mp4" />
+            Your browser does not support embedded video. <a href="/videos/end2end-sr-2026-12.mp4">Open the demonstration video.</a>
           </video>
           <figcaption><p>Multi-camera visual perception and local scene replay.</p></figcaption>
         </figure>
         <figure className="demo-frame">
-          <video className="demo-video-standard" controls playsInline preload="none" poster="/videos/demo-presentation-2-cropped-poster.jpg" aria-label="Multi-camera perception and 3D semantic occupancy visualization, 30-second demonstration">
-            <source src="/videos/demo-presentation-2-cropped.mp4" type="video/mp4" />
-            Your browser does not support embedded video. <a href="/videos/demo-presentation-2-cropped.mp4">Open the second demonstration video.</a>
+          <video className="demo-video-standard" controls playsInline preload="none" poster="/videos/occupancy-topview-2026-12-poster.jpg" aria-label="Multi-camera perception and bird’s-eye-view semantic occupancy prediction, 30-second demonstration">
+            <source src="/videos/occupancy-topview-2026-12.mp4" type="video/mp4" />
+            Your browser does not support embedded video. <a href="/videos/occupancy-topview-2026-12.mp4">Open the second demonstration video.</a>
           </video>
-          <figcaption><p>Multi-camera perception and 3D semantic occupancy visualization · 30 seconds.</p></figcaption>
+          <figcaption><p>Multi-camera perception and bird’s-eye-view semantic occupancy prediction · 30 seconds.</p></figcaption>
         </figure>
       </section>
       <section id="about">
