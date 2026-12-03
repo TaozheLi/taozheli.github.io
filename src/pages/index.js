@@ -63,13 +63,13 @@ const IndexPage = ({ location }) => (
       <section id="demo" className="featured-demo" aria-labelledby="demo-title">
         <h2 id="demo-title" className="numbered-heading">Demo Presentation</h2>
         <figure className="demo-frame">
-          <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster.jpg" aria-label="Our first end-to-end autonomous driving model trained on team-collected data from the University of Oklahoma Norman campus">
+          <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster.jpg" aria-label="Our first seven-camera end-to-end autonomous driving model trained on team-collected data from the University of Oklahoma Norman campus">
             <source src="/videos/end2end-sr-2026-12.mp4" type="video/mp4" />
             Your browser does not support embedded video. <a href="/videos/end2end-sr-2026-12.mp4">Open the demonstration video.</a>
           </video>
           <figcaption>
             <h3>Our First End-to-End Driving Model · OU Norman Campus</h3>
-            <p>We trained our first end-to-end autonomous driving model using data collected by our team on the University of Oklahoma’s Norman campus. This demo shows the model’s visual perception and planning outputs alongside multi-camera footage, including surrounding objects, road layout, and the predicted driving path.</p>
+            <p>This demo showcases our first end-to-end autonomous driving model, trained on data collected by our team at the University of Oklahoma’s Norman campus. The model uses inputs from seven cameras. The visualization presents these camera views alongside perception and planning outputs, including surrounding objects, road layout, and the predicted driving path.</p>
           </figcaption>
         </figure>
         <figure className="demo-frame">
