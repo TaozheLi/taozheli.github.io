@@ -69,7 +69,7 @@ const IndexPage = ({ location }) => (
           </video>
           <figcaption>
             <h3>Our First End-to-End Driving Model · OU Norman Campus</h3>
-            <p>This demo showcases our first end-to-end autonomous driving model, trained on data collected by our team at the University of Oklahoma’s Norman campus. The model takes seven camera views, ego-vehicle state, and driving commands as inputs, without using LiDAR. The model is deployed on NVIDIA Thor. The visualization presents these camera views alongside perception and planning outputs, including surrounding objects, road layout, and the predicted driving path.</p>
+            <p>Our first end-to-end driving model, trained on data collected at OU’s Norman campus and deployed on NVIDIA Thor. Inputs: seven cameras, ego-vehicle state, and driving commands. No LiDAR.</p>
           </figcaption>
         </figure>
         <figure className="demo-frame">
