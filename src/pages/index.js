@@ -15,6 +15,7 @@ const Main = styled.main`
   .demo-frame video { display: block; width: 100%; height: auto; aspect-ratio: 28 / 9; background: #020c1b; }
   .demo-frame figcaption { padding: 18px 24px; color: var(--light-slate); font-size: var(--fz-md); }
   .demo-frame p { margin: 0; }
+  .demo-frame figcaption h3 { margin: 0 0 10px; color: var(--lightest-slate); font-size: var(--fz-lg); }
   .eyebrow { color: var(--green); font-family: var(--font-mono); }
   .hero h1 { margin: 15px 0; }
   .hero h2 { font-size: clamp(28px, 5vw, 60px); color: var(--slate); }
@@ -62,11 +63,14 @@ const IndexPage = ({ location }) => (
       <section id="demo" className="featured-demo" aria-labelledby="demo-title">
         <h2 id="demo-title" className="numbered-heading">Demo Presentation</h2>
         <figure className="demo-frame">
-          <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster.jpg" aria-label="Multi-camera visual perception and local scene replay demonstration">
+          <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster.jpg" aria-label="Our first end-to-end autonomous driving model trained on team-collected data from the University of Oklahoma Norman campus">
             <source src="/videos/end2end-sr-2026-12.mp4" type="video/mp4" />
             Your browser does not support embedded video. <a href="/videos/end2end-sr-2026-12.mp4">Open the demonstration video.</a>
           </video>
-          <figcaption><p>Multi-camera visual perception and local scene replay.</p></figcaption>
+          <figcaption>
+            <h3>Our First End-to-End Driving Model · OU Norman Campus</h3>
+            <p>We trained our first end-to-end autonomous driving model using data collected by our team on the University of Oklahoma’s Norman campus. This demo shows the model’s visual perception and planning outputs alongside multi-camera footage, including surrounding objects, road layout, and the predicted driving path.</p>
+          </figcaption>
         </figure>
         <figure className="demo-frame">
           <video className="demo-video-standard" controls playsInline preload="none" poster="/videos/occupancy-topview-2026-12-poster.jpg" aria-label="Multi-camera perception and bird’s-eye-view semantic occupancy prediction, 30-second demonstration">
