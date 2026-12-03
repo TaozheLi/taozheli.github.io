@@ -69,7 +69,7 @@ const IndexPage = ({ location }) => (
           </video>
           <figcaption>
             <h3>Our First End-to-End Driving Model · OU Norman Campus</h3>
-            <p>Our first end-to-end driving model, trained on data collected at OU’s Norman campus and deployed on NVIDIA Thor. Inputs: seven cameras, ego-vehicle state, and driving commands. No LiDAR.</p>
+            <p>Our first end-to-end driving model, trained on data collected at OU’s Norman campus. Fixed 15 FPS inference on NVIDIA Thor. Inputs: seven cameras, ego-vehicle state, and driving commands. No LiDAR.</p>
           </figcaption>
         </figure>
         <figure className="demo-frame">
