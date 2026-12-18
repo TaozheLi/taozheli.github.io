@@ -86,7 +86,7 @@ const LabCarSetup = () => {
       <ul>
         <li><strong>7 cameras:</strong> two front-facing (front_wide, front_narrow), one rear-facing (back_wide), and four corner views (front_left, front_right, back_left, back_right).</li>
         <li><strong>Ouster OS1-128:</strong> 128-beam LiDAR</li>
-        <li><strong>NVIDIA Thor:</strong> fixed 15 FPS end-to-end inference.</li>
+        <li><strong>NVIDIA Thor:</strong> in-vehicle computing chip.</li>
       </ul>
       <p>The end-to-end model uses only the seven cameras, ego-vehicle state, and driving commands; LiDAR is not used as a model input.</p>
     </div>
