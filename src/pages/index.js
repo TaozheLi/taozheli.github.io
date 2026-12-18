@@ -84,7 +84,7 @@ const ExperimentalSetup = () => {
       </div>
       <p>MiLa’s autonomous driving research platform at the University of Oklahoma.</p>
       <ul>
-        <li><strong>7 cameras:</strong> two front-facing, one rear-facing (back_wide), and four corner views (front_left, front_right, back_left, back_right).</li>
+        <li><strong>7 cameras:</strong> two front-facing (front_wide, front_narrow), one rear-facing (back_wide), and four corner views (front_left, front_right, back_left, back_right).</li>
         <li><strong>128-beam LiDAR</strong></li>
         <li><strong>NVIDIA Thor:</strong> fixed 15 FPS end-to-end inference.</li>
       </ul>
