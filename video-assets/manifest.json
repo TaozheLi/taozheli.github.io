@@ -1,16 +1,17 @@
 [
   {
-    "file": "end2end-sr-2026-12.mp4",
-    "bytes": 41002529,
-    "sha256": "79d957215ee3a606146cca2288077b1132922c341f9f1bf1e5556cc8d050a56d",
+    "file": "end2end-sr-trimmed-2026-12.mp4",
+    "bytes": 46581039,
+    "sha256": "8474d8bff9e5107d2552236deda2f60ca29a964cd1d3a7b6fb76da9ac265a908",
     "parts": [
-      "end2end-sr-2026-12.mp4.part000",
-      "end2end-sr-2026-12.mp4.part001",
-      "end2end-sr-2026-12.mp4.part002",
-      "end2end-sr-2026-12.mp4.part003",
-      "end2end-sr-2026-12.mp4.part004",
-      "end2end-sr-2026-12.mp4.part005",
-      "end2end-sr-2026-12.mp4.part006"
+      "end2end-sr-trimmed-2026-12.mp4.part000",
+      "end2end-sr-trimmed-2026-12.mp4.part001",
+      "end2end-sr-trimmed-2026-12.mp4.part002",
+      "end2end-sr-trimmed-2026-12.mp4.part003",
+      "end2end-sr-trimmed-2026-12.mp4.part004",
+      "end2end-sr-trimmed-2026-12.mp4.part005",
+      "end2end-sr-trimmed-2026-12.mp4.part006",
+      "end2end-sr-trimmed-2026-12.mp4.part007"
     ]
   },
   {
