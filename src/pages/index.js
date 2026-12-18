@@ -9,7 +9,8 @@ const Main = styled.main`
   counter-reset: section;
   .hero { min-height: 85vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
   .featured-demo { padding-top: 0; }
-  .experimental-setup { margin-bottom: 40px; padding: 24px; background: var(--light-navy); border: 1px solid var(--lightest-navy); border-radius: var(--border-radius); }
+  .lab-car-section { padding-top: 0; }
+  .experimental-setup { margin-bottom: 0; padding: 24px; background: var(--light-navy); border: 1px solid var(--lightest-navy); border-radius: var(--border-radius); }
   .experimental-setup h3 { color: var(--lightest-slate); margin-top: 0; }
   .setup-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: #020c1b; border-radius: var(--border-radius); }
   .setup-thumbnails { display: flex; gap: 10px; margin: 12px 0 24px; }
@@ -69,11 +70,10 @@ const setupPhotos = [
   { file: 'vehicle-1.jpg', alt: 'Rear view showing the roof-mounted sensor rig and cabling' },
 ];
 
-const ExperimentalSetup = () => {
+const LabCarSetup = () => {
   const [selected, setSelected] = useState(0);
   return (
     <div className="experimental-setup" id="experimental-setup">
-      <h3>Experimental Setup</h3>
       <img className="setup-photo" src={`/images/experimental-setup/${setupPhotos[selected].file}`} alt={setupPhotos[selected].alt} width="1024" height="768" />
       <div className="setup-thumbnails" role="group" aria-label="Research vehicle photos">
         {setupPhotos.map((photo, index) => (
@@ -104,9 +104,12 @@ const IndexPage = ({ location }) => (
         {profile.intro.startsWith('Personal website in preparation') && <p className="draft">Draft portfolio · Personal details pending</p>}
         <a className="button" href="#projects">Explore my work</a>
       </section>
+      <section id="lab-car-setup" className="lab-car-section" aria-labelledby="lab-car-title">
+        <h2 id="lab-car-title" className="numbered-heading">Lab Car Setup</h2>
+        <LabCarSetup />
+      </section>
       <section id="demo" className="featured-demo" aria-labelledby="demo-title">
         <h2 id="demo-title" className="numbered-heading">Demo Presentation</h2>
-        <ExperimentalSetup />
         <figure className="demo-frame">
           <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster.jpg" aria-label="Our first end-to-end driving model trained on OU Norman campus data, using seven cameras, ego-vehicle state, and driving commands without LiDAR">
             <source src="/videos/end2end-sr-2026-12.mp4" type="video/mp4" />
