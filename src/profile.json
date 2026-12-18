@@ -1,7 +1,7 @@
 {
   "name": "Taozhe Li",
   "headline": "Perception. Autonomy. Real-world systems.",
-  "intro": "I’m a Ph.D. candidate at the University of Oklahoma, focusing on visual perception, end-to-end autonomous driving, and SLAM. I develop learning-based systems in Python and C++ and optimize them for real-time deployment on NVIDIA platforms.",
+  "intro": "I’m a Ph.D. candidate at the University of Oklahoma, working on visual perception, end-to-end autonomous driving, and SLAM. My work spans real-world data collection, learning-based algorithm development, and deployment on autonomous vehicles, with a focus on efficient inference on NVIDIA platforms.",
   "email": "Taozhe.Li-1@ou.edu",
   "github": "https://github.com/TaozheLi",
   "linkedin": "https://www.linkedin.com/in/taozhe-li-44011828a/",
