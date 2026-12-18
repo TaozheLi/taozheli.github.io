@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import PropTypes from 'prop-types';
 import styled from 'styled-components';
 import { Layout } from '@components';
@@ -9,6 +9,18 @@ const Main = styled.main`
   counter-reset: section;
   .hero { min-height: 85vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
   .featured-demo { padding-top: 0; }
+  .experimental-setup { margin-bottom: 40px; padding: 24px; background: var(--light-navy); border: 1px solid var(--lightest-navy); border-radius: var(--border-radius); }
+  .experimental-setup h3 { color: var(--lightest-slate); margin-top: 0; }
+  .setup-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: #020c1b; border-radius: var(--border-radius); }
+  .setup-thumbnails { display: flex; gap: 10px; margin: 12px 0 24px; }
+  .setup-thumbnails button { flex: 1; min-width: 0; padding: 3px; border: 2px solid transparent; border-radius: var(--border-radius); background: transparent; cursor: pointer; }
+  .setup-thumbnails button[aria-pressed='true'] { border-color: var(--green); }
+  .setup-thumbnails button:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+  .setup-thumbnails img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .experimental-setup li { margin-bottom: 8px; }
+  .experimental-setup p:last-child { margin-bottom: 0; }
+  @media (max-width: 480px) { .experimental-setup { padding: 16px; } .setup-thumbnails { gap: 4px; } }
+
   .demo-frame { margin: 0; border: 1px solid var(--lightest-navy); border-radius: var(--border-radius); overflow: hidden; background: var(--light-navy); }
   .demo-frame + .demo-frame { margin-top: 32px; }
   .demo-frame .demo-video-standard { aspect-ratio: 3 / 1; }
@@ -49,6 +61,38 @@ const ExternalLink = ({ href, children }) =>
   href ? <a href={href} target="_blank" rel="noopener noreferrer">{children}</a> : null;
 ExternalLink.propTypes = { href: PropTypes.string, children: PropTypes.node };
 
+const setupPhotos = [
+  { file: 'vehicle-3.jpg', alt: 'MiLa autonomous driving research vehicle, front three-quarter view' },
+  { file: 'vehicle-4.jpg', alt: 'Side view of the MiLa vehicle and roof-mounted sensor rig' },
+  { file: 'vehicle-2.jpg', alt: 'MiLa Autonomous Driving branding and roof sensors' },
+  { file: 'vehicle-5.jpg', alt: 'Front view of the research vehicle and sensor arrangement' },
+  { file: 'vehicle-1.jpg', alt: 'Rear view showing the roof-mounted sensor rig and cabling' },
+];
+
+const ExperimentalSetup = () => {
+  const [selected, setSelected] = useState(0);
+  return (
+    <div className="experimental-setup" id="experimental-setup">
+      <h3>Experimental Setup</h3>
+      <img className="setup-photo" src={`/images/experimental-setup/${setupPhotos[selected].file}`} alt={setupPhotos[selected].alt} width="1024" height="768" />
+      <div className="setup-thumbnails" role="group" aria-label="Research vehicle photos">
+        {setupPhotos.map((photo, index) => (
+          <button key={photo.file} type="button" aria-label={`Show photo ${index + 1}: ${photo.alt}`} aria-pressed={selected === index} onClick={() => setSelected(index)}>
+            <img src={`/images/experimental-setup/${photo.file}`} alt="" loading="lazy" width="160" height="120" />
+          </button>
+        ))}
+      </div>
+      <p>MiLa’s autonomous driving research platform at the University of Oklahoma.</p>
+      <ul>
+        <li><strong>7 cameras:</strong> two front-facing, one rear-facing (back_wide), and four corner views (front_left, front_right, back_left, back_right).</li>
+        <li><strong>128-beam LiDAR</strong></li>
+        <li><strong>NVIDIA Thor:</strong> fixed 15 FPS end-to-end inference.</li>
+      </ul>
+      <p>The end-to-end model uses only the seven cameras, ego-vehicle state, and driving commands; LiDAR is not used as a model input.</p>
+    </div>
+  );
+};
+
 const IndexPage = ({ location }) => (
   <Layout location={location}>
     <Main className="fillHeight">
@@ -62,6 +106,7 @@ const IndexPage = ({ location }) => (
       </section>
       <section id="demo" className="featured-demo" aria-labelledby="demo-title">
         <h2 id="demo-title" className="numbered-heading">Demo Presentation</h2>
+        <ExperimentalSetup />
         <figure className="demo-frame">
           <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster.jpg" aria-label="Our first end-to-end driving model trained on OU Norman campus data, using seven cameras, ego-vehicle state, and driving commands without LiDAR">
             <source src="/videos/end2end-sr-2026-12.mp4" type="video/mp4" />
