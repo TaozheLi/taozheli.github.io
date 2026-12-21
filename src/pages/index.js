@@ -24,6 +24,9 @@ const Main = styled.main`
 
   .demo-frame { margin: 0; border: 1px solid var(--lightest-navy); border-radius: var(--border-radius); overflow: hidden; background: var(--light-navy); }
   .demo-frame + .demo-frame { margin-top: 32px; }
+  .demo-frame .demo-video-maplabel { aspect-ratio: 16 / 9; }
+  .demo-features { padding-left: 22px; margin: 16px 0; }
+  .demo-features li { margin-bottom: 10px; }
   .demo-frame .demo-video-standard { aspect-ratio: 3 / 1; }
   .demo-frame video { display: block; width: 100%; height: auto; aspect-ratio: 28 / 9; background: #020c1b; }
   .demo-frame figcaption { padding: 18px 24px; color: var(--light-slate); font-size: var(--fz-md); }
@@ -110,6 +113,22 @@ const IndexPage = ({ location }) => (
       </section>
       <section id="demo" className="featured-demo" aria-labelledby="demo-title">
         <h2 id="demo-title" className="numbered-heading">Demo Presentation</h2>
+        <figure className="demo-frame">
+          <video className="demo-video-maplabel" controls playsInline preload="none" poster="/videos/maplabel-demo-poster.jpg" aria-label="MapLabel: HD-map labeling for autonomous driving">
+            <source src="/videos/maplabel-demo.mp4" type="video/mp4" />
+            Your browser does not support embedded video. <a href="/videos/maplabel-demo.mp4">Open the MapLabel demonstration video.</a>
+          </video>
+          <figcaption>
+            <h3>MapLabel: HD-map labeling for autonomous driving</h3>
+            <ul className="demo-features">
+              <li><strong>Auto-built maps:</strong> each drive’s LiDAR scans are merged into a clean top-down map, with vehicles and pedestrians removed.</li>
+              <li><strong>AI pre-labels:</strong> a model proposes lane lines, road boundaries, crosswalks and stop lines; labelers accept (Y), reject (X) or draw the rest.</li>
+              <li><strong>Camera check:</strong> labels are projected live into all 7 cameras to verify frame by frame.</li>
+              <li><strong>Quality control:</strong> automatic checks on submit, plus a review dashboard.</li>
+            </ul>
+            <p><strong>Result:</strong> 21 drives, 26.4 km, 2,961 map elements, labeled by 8 people in the browser and used to train SparseDrive, a camera-only end-to-end driving model.</p>
+          </figcaption>
+        </figure>
         <figure className="demo-frame">
           <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster-79s.jpg" aria-label="Our first end-to-end driving model trained on OU Norman campus data, using seven cameras, ego-vehicle state, and driving commands without LiDAR">
             <source src="/videos/end2end-sr-trimmed-2026-12.mp4" type="video/mp4" />

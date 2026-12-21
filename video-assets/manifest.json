@@ -1,5 +1,14 @@
 [
   {
+    "file": "maplabel-demo.mp4",
+    "bytes": 10674317,
+    "sha256": "2f3072ae0b6219643c27a6f0f3267a4d8ddb7836c23b1651b4fda1b55552e027",
+    "parts": [
+      "maplabel-demo.mp4.part000",
+      "maplabel-demo.mp4.part001"
+    ]
+  },
+  {
     "file": "end2end-sr-trimmed-2026-12.mp4",
     "bytes": 46581039,
     "sha256": "8474d8bff9e5107d2552236deda2f60ca29a964cd1d3a7b6fb76da9ac265a908",
