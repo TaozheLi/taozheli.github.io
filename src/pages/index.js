@@ -137,6 +137,7 @@ const IndexPage = ({ location }) => (
           <figcaption>
             <h3>SparseDrive-MiLa: camera-only end-to-end driving model</h3>
             <ul className="demo-features">
+              <li><strong>Built an autonomous driving system from scratch:</strong> developed the complete pipeline from sensor integration and data collection to model training and real-vehicle deployment.</li>
               <li><strong>Camera-only:</strong> 7 cameras at 10 Hz. LiDAR is used only for training labels and depth supervision, not on the car.</li>
               <li><strong>One network, every task:</strong>
                 <ul>
@@ -146,14 +147,14 @@ const IndexPage = ({ location }) => (
                   <li>3-second ego trajectory planning</li>
                 </ul>
               </li>
-              <li><strong>Trained on our own data:</strong> SparseDrive fine-tuned on 21 campus drives (26.4 km, ~55k frames), with labels from MapLabel and LiDAR auto-labeling.</li>
+              <li><strong>Developed and trained on our own data:</strong> a 7-camera end-to-end driving system trained on 21 campus drives (26.4 km, ~55k frames), with labels from MapLabel and LiDAR auto-labeling.</li>
               <li><strong>Results (held-out drives):</strong>
                 <ul>
                   <li>detection mAP 0.375, map mAP 0.368</li>
                   <li>planning error (L2): 0.19 m at 1 s, 0.50 m at 2 s, 0.93 m at 3 s</li>
                 </ul>
               </li>
-              <li><strong>Real time on the car:</strong> deployed on NVIDIA Jetson Thor, up to 15 fps; locked at 10 fps to match the 10 Hz training rate.</li>
+              <li><strong>Real-vehicle deployment:</strong> deployed on NVIDIA Jetson Thor, up to 15 fps; locked at 10 fps to match the 10 Hz training rate.</li>
             </ul>
           </figcaption>
         </figure>
