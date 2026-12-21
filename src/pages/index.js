@@ -112,7 +112,7 @@ const IndexPage = ({ location }) => (
         <LabCarSetup />
       </section>
       <section id="demo" className="featured-demo" aria-labelledby="demo-title">
-        <h2 id="demo-title" className="numbered-heading">Demo Presentation</h2>
+        <h2 id="demo-title" className="numbered-heading">Project Presentation</h2>
         <figure className="demo-frame">
           <video className="demo-video-maplabel" controls playsInline preload="none" poster="/videos/maplabel-demo-poster.jpg" aria-label="MapLabel: HD-map labeling for autonomous driving">
             <source src="/videos/maplabel-demo.mp4" type="video/mp4" />
