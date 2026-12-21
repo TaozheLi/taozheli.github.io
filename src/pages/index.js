@@ -130,13 +130,31 @@ const IndexPage = ({ location }) => (
           </figcaption>
         </figure>
         <figure className="demo-frame">
-          <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster-79s.jpg" aria-label="Our first end-to-end driving model trained on OU Norman campus data, using seven cameras, ego-vehicle state, and driving commands without LiDAR">
+          <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster-79s.jpg" aria-label="SparseDrive-MiLa camera-only end-to-end driving model, using seven cameras at 10 Hz on OU campus drives">
             <source src="/videos/end2end-sr-trimmed-2026-12.mp4" type="video/mp4" />
             Your browser does not support embedded video. <a href="/videos/end2end-sr-trimmed-2026-12.mp4">Open the demonstration video.</a>
           </video>
           <figcaption>
-            <h3>Our First End-to-End Driving Model · OU Norman Campus</h3>
-            <p>Our first end-to-end driving model, trained on data collected at OU’s Norman campus. Fixed 15 FPS inference on NVIDIA Thor. Inputs: seven cameras, ego-vehicle state, and driving commands. No LiDAR.</p>
+            <h3>SparseDrive-MiLa: camera-only end-to-end driving model</h3>
+            <ul className="demo-features">
+              <li><strong>Camera-only:</strong> 7 cameras at 10 Hz. LiDAR is used only for training labels and depth supervision, not on the car.</li>
+              <li><strong>One network, every task:</strong>
+                <ul>
+                  <li>3D detection and tracking (10 classes)</li>
+                  <li>online mapping (lane dividers, road boundaries, crosswalks)</li>
+                  <li>motion prediction for surrounding agents</li>
+                  <li>3-second ego trajectory planning</li>
+                </ul>
+              </li>
+              <li><strong>Trained on our own data:</strong> SparseDrive fine-tuned on 21 campus drives (26.4 km, ~55k frames), with labels from MapLabel and LiDAR auto-labeling.</li>
+              <li><strong>Results (held-out drives):</strong>
+                <ul>
+                  <li>detection mAP 0.375, map mAP 0.368</li>
+                  <li>planning error (L2): 0.19 m at 1 s, 0.50 m at 2 s, 0.93 m at 3 s</li>
+                </ul>
+              </li>
+              <li><strong>Real time on the car:</strong> deployed on NVIDIA Jetson Thor, up to 15 fps; locked at 10 fps to match the 10 Hz training rate.</li>
+            </ul>
           </figcaption>
         </figure>
         <figure className="demo-frame">
