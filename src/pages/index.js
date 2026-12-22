@@ -130,9 +130,9 @@ const IndexPage = ({ location }) => (
           </figcaption>
         </figure>
         <figure className="demo-frame">
-          <video controls playsInline preload="none" poster="/videos/end2end-sr-2026-12-poster-79s.jpg" aria-label="SparseDrive-MiLa camera-only end-to-end driving model, using seven cameras at 10 Hz on OU campus drives">
-            <source src="/videos/end2end-sr-trimmed-2026-12.mp4" type="video/mp4" />
-            Your browser does not support embedded video. <a href="/videos/end2end-sr-trimmed-2026-12.mp4">Open the demonstration video.</a>
+          <video controls playsInline preload="none" poster="/videos/sparsedrive-mila-v1-poster.jpg" aria-label="SparseDrive-MiLa camera-only end-to-end driving model, using seven cameras at 10 Hz on OU campus drives">
+            <source src="/videos/sparsedrive-mila-v1-trimmed.mp4" type="video/mp4" />
+            Your browser does not support embedded video. <a href="/videos/sparsedrive-mila-v1-trimmed.mp4">Open the demonstration video.</a>
           </video>
           <figcaption>
             <h3>SparseDrive-MiLa: camera-only end-to-end driving model</h3>
